@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hilman Rozalee portfolio</title>
-<meta name="claude:search" content="A clean grey-and-white personal portfolio on a light grey page with white cards for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds his photo, name, introduction, navigation and contact; the right column shows his story, what he does, experience, a featured case study, colour-coded project cards with filters, skills and education. Serif headings on a white and grey palette. Also called a developer portfolio, personal website or online CV.">
+<meta name="claude:search" content="An Apple-inspired personal portfolio with frosted Liquid Glass cards on a soft light background for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds his photo, name, introduction, navigation and contact; the right column shows his story, what he does, experience, a featured case study, colour-coded project cards with filters, skills and education. Serif headings on a white and grey palette. Also called a developer portfolio, personal website or online CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light;--bg:#eceef0;--white:#ffffff;--card:#f3f4f6;--ink:#1c1d1f;--mute:#5f6266;--line:#e2e2e4;--serif:Newsreader,Georgia,"Times New Roman",serif;
+:root{color-scheme:light;--bg:#f5f5f7;--white:#ffffff;--card:#f3f4f6;--ink:#1d1d1f;--mute:#6e6e73;--line:#e2e2e4;--serif:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;
 --blue:#2f3134;--blues:#ececee;
 --violet:#3d4044;--violets:#efeff1;
 --teal:#4a4d52;--teals:#f1f1f2;
@@ -16,7 +16,7 @@
 :root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;margin:0}
 a{color:inherit}
 img{max-width:100%}
@@ -32,10 +32,39 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .lab,.status{background:var(--white)!important}
 .soc a,.soc button:not(.p),.filters button:not([aria-pressed=true]){background:var(--white)}
 .soc .p{color:#fff}.btn.p{color:#fff}
+
+/* Apple-style Liquid Glass */
+.bgfx{position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(40vw 40vw at 8% 12%,rgba(0,113,227,.16),transparent 70%),
+ radial-gradient(38vw 38vw at 92% 18%,rgba(175,82,222,.13),transparent 70%),
+ radial-gradient(44vw 44vw at 78% 88%,rgba(255,149,0,.10),transparent 70%),
+ radial-gradient(36vw 36vw at 18% 82%,rgba(52,199,89,.09),transparent 70%),#f5f5f7}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em}
+.side h1{letter-spacing:-.03em}
+.job,.pc,.feat,.ed div,.nums div,.do div,.sk div,.ach li,.hello .box{
+ background:rgba(255,255,255,.58)!important;
+ -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+ border:1px solid rgba(255,255,255,.8)!important;
+ box-shadow:0 10px 30px rgba(28,32,56,.07),inset 0 1px 0 rgba(255,255,255,.95)}
+.job,.pc,.feat,.sk div{border-radius:22px!important}
+.lab,.status,.soc a,.soc button:not(.p),.filters button:not([aria-pressed=true]),.pc .cat,.job .when{
+ background:rgba(255,255,255,.65)!important;-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);
+ border:1px solid rgba(255,255,255,.85)!important;color:var(--ink)!important;box-shadow:0 2px 8px rgba(28,32,56,.05)}
+.pc .m,.kpis div,.psr div,.steps span{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.7)}
+.chips span{background:rgba(0,0,0,.05)!important;color:var(--ink)!important}
+.pc .m strong,.kpis strong,.nums strong,.psr b,.do b,.sk h3,.pc dt,.ed em,.ach span{color:var(--ink)!important}
+.soc .p,.btn.p,.filters button[aria-pressed=true]{background:#0071e3!important;border-color:#0071e3!important;color:#fff!important}
+.pc details summary,.toc a.on{color:#0071e3!important}
+.toc a.on::before{background:#0071e3!important}
+.steps span.a{color:#0071e3!important}
+.hello .box{background:linear-gradient(135deg,rgba(0,113,227,.92),rgba(64,156,255,.88))!important;color:#fff!important;border-color:rgba(255,255,255,.4)!important}
+.photo{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.4))!important;box-shadow:0 10px 30px rgba(28,32,56,.12)}
+main section{border-bottom-color:rgba(0,0,0,.06)!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="bgfx" aria-hidden="true"></div>
 
 <style>
 .page{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}

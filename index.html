@@ -4,16 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hilman Rozalee portfolio</title>
-<meta name="claude:search" content="An Apple-inspired personal portfolio with frosted Liquid Glass cards on a soft light background for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds his photo, name, introduction, navigation and contact; the right column shows his story, what he does, experience, a featured case study, colour-coded project cards with filters, skills and education. Serif headings on a white and grey palette. Also called a developer portfolio, personal website or online CV.">
+<meta name="claude:search" content="An Apple-inspired personal portfolio with frosted Liquid Glass cards on a soft light background, colour-coded in blue, purple, green and orange by type of work for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds his photo, name, introduction, navigation and contact; the right column shows his story, what he does, experience, a featured case study, colour-coded project cards with filters, skills and education. Serif headings on a white and grey palette. Also called a developer portfolio, personal website or online CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#f5f5f7;--white:#ffffff;--card:#f3f4f6;--ink:#1d1d1f;--mute:#6e6e73;--line:#e2e2e4;--serif:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,Arial,sans-serif;
---blue:#2f3134;--blues:#ececee;
---violet:#3d4044;--violets:#efeff1;
---teal:#4a4d52;--teals:#f1f1f2;
---orange:#55585d;--oranges:#eaeaec}
-:root[data-theme]{color-scheme:light}
+--blue:#0066cc;--blues:rgba(0,113,227,.12);
+--violet:#8944ab;--violets:rgba(175,82,222,.13);
+--teal:#248a3d;--teals:rgba(52,199,89,.14);
+--orange:#c9500a;--oranges:rgba(255,149,0,.15)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;overflow-x:clip}
@@ -41,24 +40,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  radial-gradient(36vw 36vw at 18% 82%,rgba(52,199,89,.09),transparent 70%),#f5f5f7}
 h1,h2,h3{font-weight:600;letter-spacing:-.02em}
 .side h1{letter-spacing:-.03em}
-.job,.pc,.feat,.ed div,.nums div,.do div,.sk div,.ach li,.hello .box{
+.job,.pc,.feat,.ed > div,.nums > div,.do > div,.sk > div,.ach li,.hello .box{
  background:rgba(255,255,255,.58)!important;
  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
  border:1px solid rgba(255,255,255,.8)!important;
  box-shadow:0 10px 30px rgba(28,32,56,.07),inset 0 1px 0 rgba(255,255,255,.95)}
-.job,.pc,.feat,.sk div{border-radius:22px!important}
-.lab,.status,.soc a,.soc button:not(.p),.filters button:not([aria-pressed=true]),.pc .cat,.job .when{
+.job,.pc,.feat,.sk > div{border-radius:22px!important}
+.soc a,.soc button:not(.p),.filters button:not([aria-pressed=true]),.status{
  background:rgba(255,255,255,.65)!important;-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);
- border:1px solid rgba(255,255,255,.85)!important;color:var(--ink)!important;box-shadow:0 2px 8px rgba(28,32,56,.05)}
-.pc .m,.kpis div,.psr div,.steps span{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.7)}
-.chips span{background:rgba(0,0,0,.05)!important;color:var(--ink)!important}
-.pc .m strong,.kpis strong,.nums strong,.psr b,.do b,.sk h3,.pc dt,.ed em,.ach span{color:var(--ink)!important}
-.soc .p,.btn.p,.filters button[aria-pressed=true]{background:#0071e3!important;border-color:#0071e3!important;color:#fff!important}
-.pc details summary,.toc a.on{color:#0071e3!important}
-.toc a.on::before{background:#0071e3!important}
-.steps span.a{color:#0071e3!important}
+ border:1px solid rgba(255,255,255,.85)!important;box-shadow:0 2px 8px rgba(28,32,56,.05)}
+.status{color:#248a3d!important}
+.lab,.pc .cat,.job .when{background:var(--cs)!important;color:var(--c)!important;border:1px solid rgba(255,255,255,.7)}
+.pc .m,.kpis div{background:var(--cs)!important;border:1px solid rgba(255,255,255,.6)}
+.psr div,.steps span{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.7)}
+.steps span.a{background:var(--cs)!important;color:var(--c)!important}
+.chips span{background:var(--cs,rgba(0,0,0,.05))!important;color:var(--c,var(--ink))!important}
+.do > div,.sk > div,.ach li{background:linear-gradient(135deg,var(--cs),rgba(255,255,255,.55))!important}
+.sk .chips{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+#f-0{--c:#1d1d1f}
+.sk .chips span{background:rgba(255,255,255,.7)!important}
+.soc .p{background:#0071e3!important;border-color:#0071e3!important;color:#fff!important}
+.btn.p{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important}
+.filters button[aria-pressed=true]{background:var(--c,#1d1d1f)!important;border-color:var(--c,#1d1d1f)!important;color:#fff!important}
+.filters button[aria-pressed=true] i{background:#fff!important}
+.toc a.on{color:#0071e3!important}.toc a.on::before{background:#0071e3!important}
 .hello .box{background:linear-gradient(135deg,rgba(0,113,227,.92),rgba(64,156,255,.88))!important;color:#fff!important;border-color:rgba(255,255,255,.4)!important}
-.photo{background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.4))!important;box-shadow:0 10px 30px rgba(28,32,56,.12)}
+.photo{background:conic-gradient(from 200deg,#0071e3 0 25%,#af52de 0 50%,#34c759 0 75%,#ff9500 0)!important;box-shadow:0 10px 30px rgba(28,32,56,.12)}
 main section{border-bottom-color:rgba(0,0,0,.06)!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -216,16 +223,16 @@ main h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
             <path d="M150 66 C200 82 230 88 248 92" stroke-width="9"/><path d="M370 66 C320 82 290 88 272 92" stroke-width="9"/>
           </g>
           <ellipse cx="173" cy="262" rx="44" ry="34" fill="#ffffff" opacity=".18"/>
-          <rect x="130" y="228" width="86" height="68" rx="4" fill="none" stroke="#e4e5e7" stroke-width="3"/>
-          <rect x="130" y="202" width="122" height="24" rx="4" fill="#e4e5e7"/>
-          <text x="139" y="219" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0b0d10">Finding flagged</text>
+          <rect x="130" y="228" width="86" height="68" rx="4" fill="none" stroke="#bf5af2" stroke-width="3"/>
+          <rect x="130" y="202" width="122" height="24" rx="4" fill="#bf5af2"/>
+          <text x="139" y="219" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#fff">Finding flagged</text>
         </g>
-        <path d="M398 186 C430 186 440 150 470 150" fill="none" stroke="#e4e5e7" stroke-width="2" stroke-dasharray="5 5"/>
+        <path d="M398 186 C430 186 440 150 470 150" fill="none" stroke="#bf5af2" stroke-width="2" stroke-dasharray="5 5"/>
         <rect x="470" y="70" width="210" height="160" rx="12" fill="#f5f6f8"/>
         <text x="490" y="102" font-family="Newsreader, Georgia, serif" font-size="20" fill="#18191b">Draft report</text>
         <rect x="490" y="118" width="170" height="7" rx="3.5" fill="#c7ccd3"/><rect x="490" y="134" width="150" height="7" rx="3.5" fill="#c7ccd3"/>
         <rect x="490" y="150" width="164" height="7" rx="3.5" fill="#c7ccd3"/><rect x="490" y="166" width="120" height="7" rx="3.5" fill="#c7ccd3"/>
-        <rect x="490" y="192" width="92" height="24" rx="12" fill="#2f3134"/><text x="503" y="209" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#fff">For review</text>
+        <rect x="490" y="192" width="92" height="24" rx="12" fill="#8944ab"/><text x="503" y="209" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#fff">For review</text>
       </svg>
     </figure>
     <div class="body">

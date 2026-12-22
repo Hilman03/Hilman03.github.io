@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hilman Rozalee portfolio</title>
+<meta name="claude:search" content="A calm, editorial personal portfolio for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds the name, introduction, navigation and contact; the right column tells his story, experience timeline, featured case study, filterable projects, skills and education. White paper look with serif headings, ink text and a cobalt accent. Also called a developer portfolio, personal website or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--card:light-dark(#f4f5f7,#1b1d21);--ink:light-dark(#18191b,#ecedef);--mute:light-dark(#5b6068,#a2a8b1);--line:light-dark(#e1e3e7,#2b2e34);--acc:light-dark(#2448b8,#8eaaff);--accs:light-dark(#e8edfb,#1f2840);--serif:Newsreader,Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--accs);color:var(--acc);font-weight:500}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.page{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px)}
+.side{position:sticky;top:0;height:100vh;padding:clamp(40px,7vh,80px) 0 40px;display:flex;flex-direction:column}
+.mono{width:84px;height:84px;border-radius:50%;background:var(--acc);color:var(--bg);display:grid;place-items:center;font:500 34px var(--serif);flex:none}
+.side h1{font-size:clamp(40px,4.6vw,56px);margin-top:26px;letter-spacing:-.01em}
+.side .full{color:var(--mute);font-size:14px;margin:8px 0 0}
+.side .role{font:500 clamp(19px,1.8vw,22px)/1.35 var(--serif);margin:18px 0 0}
+.side .intro{color:var(--mute);margin:12px 0 0;max-width:40ch}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;margin-top:20px;color:var(--ink)}
+.status i{width:9px;height:9px;border-radius:50%;background:#1f9d55;box-shadow:0 0 0 4px light-dark(#dff3e7,#173323)}
+.toc{display:flex;flex-direction:column;gap:2px;margin-top:36px}
+.toc a{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--mute);font-size:14px;font-weight:500;min-height:38px}
+.toc a::before{content:"";width:28px;height:1.5px;background:currentColor;transition:width .2s}
+.toc a.on,.toc a:hover{color:var(--ink)}
+.toc a.on::before{width:60px;background:var(--acc)}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:28px}
+.soc a,.soc button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font:500 14px Inter,sans-serif;background:none;color:var(--ink);cursor:pointer}
+.soc a:hover,.soc button:hover{border-color:var(--ink)}
+.soc .p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#copied{font-size:13px;color:var(--mute);min-height:18px;margin-top:8px}
+@media(max-width:980px){.page{grid-template-columns:minmax(0,1fr)}.side{position:static;height:auto;padding-bottom:0}.toc{display:none}.soc{margin-top:0}}
+</style>
+<div class="page">
+<aside class="side">
+  <div class="mono" aria-hidden="true">H</div>
+  <h1>Hilman Rozalee</h1>
+  <p class="full">Muhammad Nurhilman bin Mohd Rozalee</p>
+  <p class="role">AI and automation developer, fresh graduate in Intelligent Systems Engineering.</p>
+  <p class="intro">I build AI systems and practical automation that take slow, manual work off people's desks.</p>
+  <span class="status"><i></i>Open to graduate roles · Malaysia</span>
+  <nav class="toc" id="toc">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a>
+  </nav>
+  <div>
+    <div class="soc">
+      <button class="p" id="copy" type="button">Copy email</button>
+      <a href="https://www.linkedin.com/in/hilman03/">LinkedIn</a>
+      <a href="https://github.com/Hilman03">GitHub</a>
+    </div>
+    <div id="copied" role="status"></div>
+  </div>
+</aside>
+
+<main>
+<style>
+main section{padding:clamp(40px,7vh,80px) 0;border-bottom:1px solid var(--line)}
+main section:last-of-type{border-bottom:0}
+.lab{font-size:14px;font-weight:600;color:var(--acc);margin:0 0 14px}
+main h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:22px}
+.about p{margin:0 0 16px;max-width:64ch}
+.about p.big{font:400 clamp(21px,2.2vw,25px)/1.45 var(--serif);color:var(--ink)}
+.now{margin-top:26px;padding:20px 22px;background:var(--card);border-radius:14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px}
+.now b{font:500 18px var(--serif);display:block}
+.now ul{margin:6px 0 0;padding-left:18px;color:var(--mute)}
+.now svg{width:40px;height:40px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.nums div{border-top:1px solid var(--line);padding-top:12px}
+.nums strong{display:block;font:500 clamp(28px,3vw,36px)/1.1 var(--serif)}
+.nums span{font-size:14px;color:var(--mute)}
+@media(max-width:520px){.nums{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="about">
+  <p class="lab">About</p>
+  <p class="big">Hi, I'm Hilman. I like problems where people are stuck doing the same tedious task again and again, because that is usually where good software can help most.</p>
+  <p>I recently completed my Bachelor of Information Systems (Hons.) in Intelligent Systems Engineering at Universiti Teknologi MARA. My final year project uses a medical vision-language model to draft chest X-ray reports, and it taught me how to take AI from a notebook into a real workflow.</p>
+  <p>During my internship at PwC Malaysia, I worked with the Assurance Financial Services team on Python tools that prepare and check financial reports. I learned to test carefully, explain technical work to non-technical colleagues and handle confidential data responsibly.</p>
+  <p>Outside of coursework, I led the Computer Science Club as President and headed the programme for a community service event on AI marketing. I enjoy building things with a team as much as building them alone.</p>
+  <div class="nums">
+    <div><strong>3.73</strong><span>Degree CGPA</span></div>
+    <div><strong>11</strong><span>Projects completed</span></div>
+    <div><strong>2</strong><span>Internships</span></div>
+  </div>
+  <div class="now">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".35"/><path d="M20 9v11l7 5" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <div><b>What I'm doing now</b>
+      <ul><li>Looking for my first full-time role in AI, data or automation</li><li>Preparing demos and write-ups for my projects</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.jobs{display:grid;gap:8px}
+.job{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:6px 28px;padding:20px;margin:0 -20px;border-radius:14px;transition:background .2s}
+.job:hover{background:var(--card)}
+.job .when{font-size:13px;color:var(--mute);padding-top:4px;font-weight:500}
+.job h3{font-size:22px}
+.job .at{color:var(--mute);font-size:15px;margin-top:2px}
+.job ul{margin:12px 0 14px;padding-left:18px}
+.job li{margin:4px 0}
+.job .note{font-size:13px;color:var(--mute);margin:12px 0 0}
+@media(max-width:620px){.job{grid-template-columns:minmax(0,1fr);margin:0;padding:16px 0}}
+</style>
+<section id="experience">
+  <p class="lab">Experience</p>
+  <h2>Where I've worked</h2>
+  <div class="jobs" id="jobs"></div>
+</section>
+
+<style>
+.feat{background:var(--card);border-radius:18px;overflow:hidden}
+.feat figure{margin:0;background:#0b0d10}
+.feat svg{display:block;width:100%;height:auto}
+.feat .body{padding:clamp(20px,3vw,32px)}
+.feat .t{font-size:13px;color:var(--mute);margin:0 0 8px;font-weight:500}
+.feat h3{font-size:clamp(25px,2.8vw,31px)}
+.psr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin:20px 0}
+.psr b{font:500 17px var(--serif);display:block}
+.psr p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 18px;font-size:14px}
+.steps span{padding:6px 12px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.steps span.a{border-color:var(--acc);color:var(--acc);font-weight:600}
+.steps i{color:var(--mute);font-style:normal}
+.warn{font-size:13px;color:var(--mute);margin:14px 0 0}
+.lk{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;font:500 14px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.soon{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px dashed var(--line);border-radius:99px;color:var(--mute);font-size:14px}
+@media(max-width:620px){.psr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work">
+  <p class="lab">Work</p>
+  <h2>Selected projects</h2>
+  <article class="feat">
+    <figure>
+      <svg viewBox="0 0 720 300" role="img" aria-label="Illustrated chest X-ray with an AI finding box and a draft report panel">
+        <defs>
+          <radialGradient id="xr" cx="40%" cy="50%" r="70%"><stop offset="0" stop-color="#2a3138"/><stop offset="1" stop-color="#07090b"/></radialGradient>
+          <linearGradient id="bn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d6dce1"/><stop offset="1" stop-color="#8c969e"/></linearGradient>
+          <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1013"/><stop offset="1" stop-color="#1b2126"/></linearGradient>
+        </defs>
+        <rect width="720" height="300" fill="url(#xr)"/>
+        <g transform="translate(70 0) scale(.78)">
+          <path d="M108 118 C78 168 76 262 98 330 C138 352 198 350 226 320 C236 252 234 176 220 118 C188 90 138 90 108 118Z" fill="url(#lg)"/>
+          <path d="M412 118 C442 168 444 262 422 330 C382 352 322 350 294 320 C284 252 286 176 300 118 C332 90 382 90 412 118Z" fill="url(#lg)"/>
+          <rect x="248" y="30" width="24" height="350" rx="10" fill="url(#bn)" opacity=".85"/>
+          <g fill="none" stroke="url(#bn)" stroke-width="7" stroke-linecap="round" opacity=".7">
+            <path d="M248 108 C190 102 128 116 96 158"/><path d="M272 108 C330 102 392 116 424 158"/>
+            <path d="M248 148 C186 144 122 160 90 204"/><path d="M272 148 C334 144 398 160 430 204"/>
+            <path d="M248 188 C186 186 120 204 90 250"/><path d="M272 188 C334 186 400 204 430 250"/>
+            <path d="M248 228 C190 228 128 246 98 292"/><path d="M272 228 C330 228 392 246 422 292"/>
+            <path d="M248 268 C196 270 142 288 118 326"/><path d="M272 268 C324 270 378 288 402 326"/>
+            <path d="M150 66 C200 82 230 88 248 92" stroke-width="9"/><path d="M370 66 C320 82 290 88 272 92" stroke-width="9"/>
+          </g>
+          <rect x="130" y="228" width="86" height="68" rx="4" fill="none" stroke="#8eaaff" stroke-width="3"/>
+          <rect x="130" y="202" width="122" height="24" rx="4" fill="#8eaaff"/>
+          <text x="139" y="219" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0b0d10">Finding flagged</text>
+        </g>
+        <g>
+          <path d="M398 186 C430 186 440 150 470 150" fill="none" stroke="#8eaaff" stroke-width="2" stroke-dasharray="5 5"/>
+          <rect x="470" y="70" width="210" height="160" rx="12" fill="#f4f5f7"/>
+          <text x="490" y="102" font-family="Newsreader, Georgia, serif" font-size="20" fill="#18191b">Draft report</text>
+          <rect x="490" y="118" width="170" height="7" rx="3.5" fill="#c7ccd3"/><rect x="490" y="134" width="150" height="7" rx="3.5" fill="#c7ccd3"/>
+          <rect x="490" y="150" width="164" height="7" rx="3.5" fill="#c7ccd3"/><rect x="490" y="166" width="120" height="7" rx="3.5" fill="#c7ccd3"/>
+          <rect x="490" y="192" width="92" height="24" rx="12" fill="#2448b8"/><text x="503" y="209" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#fff">For review</text>
+        </g>
+      </svg>
+    </figure>
+    <div class="body">
+      <p class="t">Final year project · Illustration of the concept</p>
+      <h3>Chest X-ray diagnosis system using vision-language models in PACS</h3>
+      <div class="psr">
+        <div><b>The problem</b><p>Radiologists review many chest X-rays every day, and writing each report takes time.</p></div>
+        <div><b>What I built</b><p>A PACS-style web system that pairs BiomedCLIP, a medical vision-language model, with Qwen2.5-1.5B-Instruct to rank findings, explain them with Grad-CAM heatmaps and draft a structured report.</p></div>
+        <div><b>My role</b><p>Designed the architecture and built the Streamlit front end, FastAPI back end, MongoDB study storage, report editing and PDF export.</p></div>
+        <div><b>The result</b><p>A working prototype that turns an uploaded X-ray or DICOM study into an editable report in about 16 seconds on average.</p></div>
+      </div>
+      <div class="steps" aria-label="Pipeline"><span>DICOM image</span><i>→</i><span>Pre-processing</span><i>→</i><span class="a">BiomedCLIP</span><i>→</i><span class="a">Qwen2.5</span><i>→</i><span>Report in PACS viewer</span></div>
+      <div class="chips"><span>Python</span><span>BiomedCLIP</span><span>Qwen2.5</span><span>Grad-CAM</span><span>FastAPI</span><span>Streamlit</span><span>MongoDB</span><span>DICOM</span></div>
+      <div class="lk" id="fl"></div>
+      <p class="warn">Academic research prototype. Not for clinical use.</p>
+    </div>
+  </article>
+
+<style>
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:38px 0 18px}
+.filters button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{display:grid;gap:8px}
+.pc{padding:22px;margin:0 -22px;border-radius:14px;display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:6px 26px;transition:background .2s}
+.pc:hover{background:var(--card)}
+.pc .m strong{display:block;font:500 clamp(26px,2.8vw,32px)/1.05 var(--serif);color:var(--acc)}
+.pc .m span{font-size:13px;color:var(--mute)}
+.pc .t{font-size:13px;color:var(--mute);margin:0 0 4px;font-weight:500}
+.pc h3{font-size:22px}
+.pc p.s{margin:8px 0 12px}
+.pc details{margin-top:14px}
+.pc summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);min-height:40px;display:inline-flex;align-items:center}
+.pc dl{margin:6px 0 0;display:grid;gap:10px;padding:16px;border-left:2px solid var(--acc);background:var(--bg)}
+.pc dt{font:500 16px var(--serif)}
+.pc dd{margin:2px 0 0;color:var(--mute);font-size:15px}
+.pc.hide{display:none}
+@media(max-width:620px){.pc{grid-template-columns:minmax(0,1fr);margin:0;padding:18px 0}}
+</style>
+  <div class="filters" id="filters"></div>
+  <div class="plist" id="plist"></div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 32px}
+.sk h3{font-size:19px;margin-bottom:10px}
+@media(max-width:620px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills">
+  <p class="lab">Skills</p>
+  <h2>What I work with</h2>
+  <div class="sk" id="sk"></div>
+</section>
+
+<style>
+.ed{display:grid;gap:20px}
+.ed div b{display:block;font:500 20px/1.25 var(--serif)}
+.ed div span{color:var(--mute);font-size:15px}
+.cw{color:var(--mute);font-size:15px;margin:18px 0 0}
+.ach{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ach li{background:var(--card);border-radius:14px;padding:16px 18px}
+.ach b{display:block;font-weight:600;line-height:1.35}
+.ach span{color:var(--mute);font-size:14px}
+@media(max-width:620px){.ach{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education">
+  <p class="lab">Education and leadership</p>
+  <h2>Learning and leading</h2>
+  <div class="ed">
+    <div><b>Bachelor of Information Systems (Hons.) Intelligent Systems Engineering</b><span>Universiti Teknologi MARA (UiTM) · Oct 2024 – Dec 2026 · CGPA 3.73</span></div>
+    <div><b>Diploma in Computer Science</b><span>Universiti Teknologi MARA (UiTM) · Mar 2022 – Aug 2024 · CGPA 3.50 · MUET Band 4</span></div>
+    <div><b>Oracle Academy: Database Programming with SQL</b><span>Certification · Dec 2024</span></div>
+  </div>
+  <p class="cw">Relevant coursework: machine learning, artificial intelligence, data mining, data structures, programming for data science, time series and forecasting, probability and statistics.</p>
+  <ul class="ach">
+    <li><b>Head of Programme, SULAM community service event (SmartLearn AI-Marketing)</b><span>UiTM · 2026</span></li>
+    <li><b>President, COSMITs Computer Science Club</b><span>UiTM · 2023</span></li>
+    <li><b>4th place, Second Global Insights Essay Contest</b><span>With the University of Finance and Economics, Mongolia · 2023</span></li>
+    <li><b>Participant, International C-PROM</b><span>Represented Malaysia among 150 participants from Thailand and Indonesia · 2022 and 2023</span></li>
+  </ul>
+</section>
+
+<style>
+.hello{padding-bottom:40px!important}
+.hello h2{font-size:clamp(34px,4.4vw,52px);max-width:16ch}
+.hello svg{display:block;width:180px;height:16px;margin:-12px 0 22px}
+.hello p{max-width:56ch;color:var(--mute)}
+.hello .mail{font:500 clamp(20px,2.4vw,26px) var(--serif);color:var(--ink);text-decoration:none;border-bottom:1px solid var(--acc)}
+footer{font-size:13px;color:var(--mute);padding:28px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="hello" id="contact">
+  <p class="lab">Contact</p>
+  <h2>Let's work together.</h2>
+  <svg viewBox="0 0 180 16" aria-hidden="true"><path d="M3 11 C40 4 80 4 120 8 S165 12 177 6" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <p>If you are hiring for AI, data or automation roles, or just want to talk about a project, I'd be glad to hear from you.</p>
+  <p><a class="mail" href="mailto:hilmanrozalee7@gmail.com">hilmanrozalee7@gmail.com</a></p>
+</section>
+<footer><span>© 2026 Muhammad Nurhilman bin Mohd Rozalee</span><span>Resume available on request</span></footer>
+</main>
+</div>
+
+<script>
+{
+  // Add your links here: demo = video, live app or dashboard; code = GitHub repository
+  const FYP = {demo:"", code:"https://github.com/Hilman03/chest-xray-diagnosis-vlm"};
+  const jobs = [
+    {when:"Sept – Dec 2026", title:"Software Developer Intern, Financial Services Automation", at:"PwC Malaysia · Assurance, Financial Services · Kuala Lumpur",
+     pts:["Enhanced Python tools that generate and check Excel-based financial reporting workbooks for audit teams","Built account mapping, formula migration, roll-forward and completeness-check functions for three entity formats","Extended an insurance comparison tool to General Insurance and General Takaful","Tested every change through user acceptance and regression testing, and wrote documentation and user guides"],
+     chips:["Python","Excel automation","Testing","Documentation"], note:"Client names, code and data are confidential and are not shown here."},
+    {when:"Mar – Aug 2024", title:"Information Technology Intern", at:"UiTM Permatang Pauh · Academic Affairs",
+     pts:["Maintained the department website for more than 1,000 students using Joomla and WordPress","Built a student management system with Python and MySQL that automated enrolment totals per course"],
+     chips:["Python","MySQL","Joomla","WordPress"]}
+  ];
+  const projects = [
+    {cat:"Automation", tag:"PwC internship", title:"Financial reporting automation tool", metric:"3", ml:"entity formats supported",
+     sum:"Builds the next year's financial reporting workbooks for an audit client from the prior-year workbook and a new trial balance.",
+     prob:"Auditors updated large, linked Excel workbooks by hand each period: copying balances, rolling figures forward, inserting new accounts and fixing formulas.",
+     appr:"Improved new account placement, completeness checks, formula migration and roll-forward, and built an exception report that flags uncertain formulas instead of guessing.",
+     res:"Roll-forward testing linked all prior-year cells for two entities and flagged 8 of 160 for review on the third, with the same results on a repeat run.",
+     next:"Make the tool rely less on fixed workbook layouts so new templates need fewer changes.",
+     chips:["Python","Excel automation","Testing"], conf:true},
+    {cat:"Automation", tag:"PwC internship", title:"Insurance financial comparison tool", metric:"49/49", ml:"sheets with 0 formula errors",
+     sum:"Compares insurance client reporting templates with regulatory return files and highlights every difference.",
+     prob:"Auditors compared client reports with regulatory returns line by line across dozens of worksheets.",
+     appr:"Extended the tool to General Insurance, fixed extraction and totals, built extraction for grey-highlighted cells, and added General Takaful as a new product line.",
+     res:"Processed 31 regulatory return files with 0 errors; 5 regression runs showed 0 differences on existing product lines.",
+     next:"Reduce unmatched rows with better wording matching between the two sources.",
+     chips:["Python","Data extraction","Regression testing"], conf:true},
+    {cat:"AI & ML", tag:"NLP and machine learning", title:"Sentiment analysis of Medium app reviews", metric:"85.61%", ml:"accuracy, Naive Bayes",
+     sum:"Classifies Google Play Store reviews of the Medium app as positive or negative, from a dataset of 62,633 reviews.",
+     prob:"App teams receive far more reviews than they can read, so it is hard to see how users feel.",
+     appr:"Removed neutral reviews, balanced the classes to 6,396 reviews each, then applied tokenisation, stop-word removal, Porter stemming and TF-IDF before comparing Naive Bayes, SVM, Logistic Regression and Random Forest.",
+     res:"Naive Bayes reached the best tested accuracy of 85.61% on an 80:20 train-test split.",
+     next:"Rebuild the model in Python and share a live demo anyone can try.",
+     chips:["RapidMiner","TF-IDF","Naive Bayes","SVM"], demoLabel:"Live demo", code:"https://github.com/Hilman03/sentiment-analysis-medium-reviews"},
+    {cat:"Data & analytics", tag:"Time-series forecasting", title:"Google stock price forecasting", metric:"1.45%", ml:"hold-out error (MAPE), Holt's method",
+     sum:"Compares smoothing and ARIMA models to forecast Alphabet (GOOGL) daily closing prices over 2,775 trading days.",
+     prob:"Find the forecasting model with the best balance of accuracy, simplicity and well-behaved residuals.",
+     appr:"Tested stationarity, used a chronological 70/30 split, and compared SES, Holt's method, ARRES and five ARIMA candidates with residual diagnostics.",
+     res:"Holt's method gave the lowest hold-out error. Auto ARIMA(3,1,2) had the best information criteria but left autocorrelation in its residuals.",
+     next:"Add a short interactive chart of the forecast against actual prices.",
+     chips:["R","ARIMA","Exponential smoothing","Time series"], demoLabel:"Chart", code:"https://github.com/Hilman03/FUTURE-FORECAST-GOOGLE-PRICE-STOCK", note:"Educational study, not financial advice."},
+    {cat:"Web & software", tag:"Full-stack web development", title:"VTech second-hand iPhone e-commerce platform", metric:"2", ml:"apps in one: storefront and admin",
+     sum:"A full-stack e-commerce prototype for buying second-hand iPhones, with a customer storefront and an admin dashboard.",
+     prob:"Show how a real shop connects customer actions to stock, orders and payments in a database.",
+     appr:"Built registration and login with sessions, AJAX product search, cart, checkout, order tracking and an admin dashboard for products, stock and transaction approval, on PHP and MySQL.",
+     res:"A working database-backed shop covering the full flow from browsing to order approval.",
+     next:"Deploy a public demo with sample data.",
+     chips:["PHP","MySQL","JavaScript","jQuery","AJAX"], demoLabel:"Live demo", code:"https://github.com/Hilman03/VTech-project-website"},
+    {cat:"Data & analytics", tag:"Business intelligence", title:"Starbucks customer behaviour analysis, Malaysia", metric:"77.8%", ml:"conversion from promotional email",
+     sum:"An interactive Power BI dashboard built from more than 4,000 customer survey responses.",
+     prob:"Understand what drives purchases, satisfaction, promotion response and membership sign-ups.",
+     appr:"Cleaned the data, created purchase and channel indicators, segmented customers by demographics, and designed views using Tufte's data-visualisation principles.",
+     res:"Promotional email converted best at 77.8%, while social media reached the most people but converted less.",
+     next:"Add short recommendations for each customer segment.",
+     chips:["Power BI","DAX","Excel"], demoLabel:"Dashboard", code:"https://github.com/Hilman03/Customer-Starbucks-Behaviour-in-Malaysia--POWERBI"},
+    {cat:"Web & software", tag:"Front-end web development", title:"Film equipment rental website", metric:"9", ml:"equipment categories",
+     sum:"A responsive front-end prototype for browsing and renting professional film-production equipment.",
+     prob:"Present a large equipment catalogue clearly, with rental guidance, policies and contact options.",
+     appr:"Built category pages, a hero slideshow, FAQ accordion, contact form, live-chat prototype and an interactive Leaflet map, with shared JavaScript across pages.",
+     res:"A multi-page, mobile-friendly catalogue covering cameras, lenses, lighting, cranes and more.",
+     next:"Publish it on GitHub Pages so visitors can browse it live.",
+     chips:["HTML5","CSS3","JavaScript","Leaflet"], demoLabel:"Live site", code:"https://github.com/Hilman03/film-equipment-rental-website"},
+    {cat:"AI & ML", tag:"Data mining", title:"Fashion sales classification with Weka", metric:"35.3%", ml:"accuracy vs 33.3% chance, a limit I documented",
+     sum:"Tests whether a J48 decision tree can predict low, medium or high sales from 100,000 fashion transactions.",
+     prob:"Retailers want to know which products and customers lead to high sales.",
+     appr:"Treated missing values and outliers, engineered a markup feature, normalised and discretised data, resampled to 3,978 balanced records and compared feature sets across four evaluation methods.",
+     res:"The best model was only slightly better than chance, and feature reduction did not help. I reported this honestly as a limit of the data and model.",
+     next:"Try stronger models such as random forests or gradient boosting on the same data.",
+     chips:["Weka","J48","Data cleaning","Feature engineering"], demoLabel:"Results", code:"https://github.com/Hilman03/fashion-sales-classification-weka"},
+    {cat:"Web & software", tag:"Diploma internship", title:"Student management system", metric:"Auto", ml:"enrolment totals per course",
+     sum:"Imports student records from Excel and keeps enrolment counts per course up to date.",
+     prob:"Enrolment totals were counted by hand from Excel files whenever records changed.",
+     appr:"Built a Python application on a MySQL database with add, update and remove operations.",
+     res:"Enrolment totals now update automatically when records change.",
+     next:"Add a simple web interface so more staff can use it.",
+     chips:["Python","MySQL","Excel"], demoLabel:"Demo video"},
+    {cat:"Web & software", tag:"Diploma internship", title:"Academic Affairs department website", metric:"1,000+", ml:"students served",
+     sum:"Maintained and updated the Academic Affairs department website for students and staff.",
+     prob:"Students rely on the website for academic information, so it must stay accurate, accessible and online.",
+     appr:"Updated pages and content and maintained the site using Joomla and WordPress.",
+     res:"Kept information accurate and the website available for more than 1,000 students.",
+     next:"Add before-and-after screenshots of the pages I updated.",
+     chips:["Joomla","WordPress","HTML/CSS"], demoLabel:"Website"}
+  ];
+  const skills = [
+    ["AI and data science",["Vision-language models","Large language models","NLP","Computer vision","Grad-CAM","Time-series forecasting","Classification","Model evaluation","Prompt engineering"]],
+    ["Languages and databases",["Python","SQL","R","PHP","JavaScript","Java","C/C++","Prolog","MySQL","MongoDB","Oracle Database"]],
+    ["Data and BI",["Power BI","DAX","Excel (VBA)","RapidMiner","WEKA","Power Apps","Power Automate"]],
+    ["Development",["FastAPI","Streamlit","HTML/CSS","jQuery","Bootstrap","Git","GitHub","Jupyter Notebook","VS Code","YAML"]]
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const chips = a => `<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
+  const link = (u,l,c) => u ? `<a class="btn ${c}" href="${esc(u)}">${esc(l)}</a>` : `<span class="soon">${esc(l)}: coming soon</span>`;
+  const gh = `<a class="btn" href="https://github.com/Hilman03">GitHub profile</a>`;
+
+  document.getElementById('jobs').innerHTML = jobs.map(j => `
+    <article class="job"><div class="when">${esc(j.when)}</div><div>
+      <h3>${esc(j.title)}</h3><div class="at">${esc(j.at)}</div>
+      <ul>${j.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${chips(j.chips)}
+      ${j.note?`<p class="note">${esc(j.note)}</p>`:''}</div></article>`).join('');
+
+  document.getElementById('fl').innerHTML = link(FYP.demo,"Watch demo","p") + (FYP.code ? link(FYP.code,"View code","") : gh);
+
+  const pl = document.getElementById('plist');
+  pl.innerHTML = projects.map(p => `
+    <article class="pc" data-cat="${esc(p.cat)}">
+      <div class="m"><strong>${esc(p.metric)}</strong><span>${esc(p.ml)}</span></div>
+      <div>
+        <p class="t">${esc(p.tag)} · ${esc(p.cat)}</p>
+        <h3>${esc(p.title)}</h3>
+        <p class="s">${esc(p.sum)}</p>
+        ${chips(p.chips)}
+        <details><summary>Read the case study</summary>
+          <dl><div><dt>Problem</dt><dd>${esc(p.prob)}</dd></div><div><dt>Approach</dt><dd>${esc(p.appr)}</dd></div><div><dt>Result</dt><dd>${esc(p.res)}</dd></div><div><dt>Next step</dt><dd>${esc(p.next)}</dd></div></dl>
+        </details>
+        ${p.note?`<p class="t" style="margin-top:10px">${esc(p.note)}</p>`:''}
+        <div class="lk">${p.conf ? `<span class="soon">Code is confidential</span>` : link(p.demo,p.demoLabel,"p") + (p.code ? link(p.code,"View code","") : gh)}</div>
+      </div>
+    </article>`).join('');
+
+  const cats = ["All", ...new Set(projects.map(p=>p.cat))];
+  const fb = document.getElementById('filters');
+  fb.innerHTML = cats.map((c,i)=>`<button type="button" id="f-${i}" aria-pressed="${i===0}">${esc(c)}</button>`).join('');
+  fb.addEventListener('click', e => {
+    const b = e.target.closest('button'); if(!b) return;
+    fb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed', String(x===b)));
+    pl.querySelectorAll('.pc').forEach(c => c.classList.toggle('hide', b.textContent!=="All" && c.dataset.cat!==b.textContent));
+  });
+
+  document.getElementById('sk').innerHTML = skills.map(([h,c]) => `<div><h3>${esc(h)}</h3>${chips(c)}</div>`).join('');
+
+  const out = document.getElementById('copied');
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('hilmanrozalee7@gmail.com'); out.textContent = 'Email copied: hilmanrozalee7@gmail.com'; }
+    catch(e) { out.textContent = 'hilmanrozalee7@gmail.com'; }
+  });
+
+  const links = [...document.querySelectorAll('#toc a')];
+  const spy = new IntersectionObserver(es => {
+    es.forEach(en => { if (en.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id)); });
+  }, {rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+}
+</script>
+</body>
+</html>

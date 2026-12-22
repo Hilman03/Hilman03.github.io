@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hilman Rozalee portfolio</title>
-<meta name="claude:search" content="A clean grey-and-white personal portfolio for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds his photo, name, introduction, navigation and contact; the right column shows his story, what he does, experience, a featured case study, colour-coded project cards with filters, skills and education. Serif headings on a white and grey palette. Also called a developer portfolio, personal website or online CV.">
+<meta name="claude:search" content="A clean grey-and-white personal portfolio on a light grey page with white cards for an Intelligent Systems Engineering graduate working in AI, data and automation. A sticky left column holds his photo, name, introduction, navigation and contact; the right column shows his story, what he does, experience, a featured case study, colour-coded project cards with filters, skills and education. Serif headings on a white and grey palette. Also called a developer portfolio, personal website or online CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141516);--card:light-dark(#f3f3f4,#1d1e20);--ink:light-dark(#1c1d1f,#ededee);--mute:light-dark(#5f6266,#a9abaf);--line:light-dark(#e2e2e4,#2e2f32);--serif:Newsreader,Georgia,"Times New Roman",serif;
---blue:light-dark(#2f3134,#e4e5e7);--blues:light-dark(#ececee,#26272a);
---violet:light-dark(#3d4044,#d6d7da);--violets:light-dark(#efeff1,#232427);
---teal:light-dark(#4a4d52,#c8c9cc);--teals:light-dark(#f1f1f2,#212225);
---orange:light-dark(#55585d,#bcbec2);--oranges:light-dark(#eaeaec,#28292c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#eceef0;--white:#ffffff;--card:#f3f4f6;--ink:#1c1d1f;--mute:#5f6266;--line:#e2e2e4;--serif:Newsreader,Georgia,"Times New Roman",serif;
+--blue:#2f3134;--blues:#ececee;
+--violet:#3d4044;--violets:#efeff1;
+--teal:#4a4d52;--teals:#f1f1f2;
+--orange:#55585d;--oranges:#eaeaec}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -24,6 +24,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .c-a{--c:var(--blue);--cs:var(--blues)}.c-b{--c:var(--violet);--cs:var(--violets)}.c-c{--c:var(--teal);--cs:var(--teals)}.c-d{--c:var(--orange);--cs:var(--oranges)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chips span{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--cs,var(--card));color:var(--c,var(--ink));font-weight:500}
+.job,.pc,.feat,.ed div,.nums div{background:var(--white)}
+.do div,.sk div,.ach li{background:var(--white)!important}
+.sk .chips span{background:var(--card)}
+.photo img{border-color:var(--white)}
+.hello .box{color:#fff}
+.lab,.status{background:var(--white)!important}
+.soc a,.soc button:not(.p),.filters button:not([aria-pressed=true]){background:var(--white)}
+.soc .p{color:#fff}.btn.p{color:#fff}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>

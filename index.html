@@ -456,28 +456,17 @@ footer{font-size:13px;color:var(--mute);padding:28px 0 40px;display:flex;justify
   const V = 'https://coursera.org/verify/';
   const certs = [
     {cls:"c-a", wide:true, by:"Amazon Web Services · Coursera · Dec 2026", title:"AWS Generative AI and AI Agents with Amazon Bedrock",
-     sum:"Professional Certificate made up of the three AWS courses below, on building generative AI applications, knowledge bases and AI agents.",
-     skills:["Generative AI agents","Retrieval-augmented generation (RAG)","Amazon Bedrock","Prompt engineering","Fine-tuning","Model evaluation","Responsible AI"],
+     sum:"Professional Certificate covering three AWS courses on building generative AI applications, knowledge bases and AI agents.",
+     skills:["Generative AI agents","Retrieval-augmented generation (RAG)","Amazon Bedrock","Prompt engineering","Fine-tuning","Model evaluation","LangChain","Responsible AI"],
      img:"aws-generative-ai-agents-bedrock-professional", w:1600, h:1236, verify:V+"professional-cert/5140Y5RAYIY2"},
-    {cls:"c-a", by:"Amazon Web Services · Coursera · Dec 2026", title:"Getting Started with AWS Generative AI for Developers",
-     sum:"Choosing foundation models and using them responsibly on AWS.",
-     skills:["Amazon Bedrock","Foundation model selection","Large language models","Prompt engineering","Responsible AI","APIs"],
-     img:"aws-getting-started-generative-ai", w:1600, h:1236, verify:V+"RR18X4MYAPNS"},
-    {cls:"c-a", by:"Amazon Web Services · Coursera · Dec 2026", title:"Generative AI Applications with Amazon Bedrock",
-     sum:"Building knowledge bases and AI agents that answer from your own data.",
-     skills:["Retrieval-augmented generation (RAG)","AI agents","Knowledge bases","Context management","AI workflows"],
-     img:"aws-generative-ai-applications-bedrock", w:1600, h:1236, verify:V+"E3K438QWGK0X"},
-    {cls:"c-a", by:"Amazon Web Services · Coursera · Dec 2026", title:"Amazon Bedrock Customization, Optimization & Automation",
-     sum:"Adapting models, measuring their quality and improving performance.",
-     skills:["Fine-tuning","Model evaluation","Model optimization","LangChain","Data processing"],
-     img:"aws-bedrock-customization-optimization", w:1600, h:1236, verify:V+"HREHB5BT91FZ"},
     {cls:"c-b", by:"IBM · Coursera · Dec 2026", title:"Build & Deploy AI Applications with Python & Flask",
      sum:"Taking an AI application from Python module to a tested, deployed web app.",
      skills:["Python","Flask","AI integration","Unit testing","APIs","Web deployment","PEP 8"],
      img:"ibm-ai-applications-python-flask", w:1600, h:1236, verify:V+"N0RUZ7R4TYXX"},
-    {cls:"c-d", wide:true, by:"Oracle Academy · Dec 2024", title:"Database Programming with SQL",
+    {cls:"c-d", by:"Oracle Academy · Dec 2024", title:"Database Programming with SQL",
      sum:"Building physical databases from a design and extracting information with SQL.",
-     skills:["SQL","Writing queries","Creating databases"]}
+     skills:["SQL","Writing queries","Creating databases"],
+     img:"oracle-database-programming-sql", w:1287, h:994}
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const chips = a => `<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;

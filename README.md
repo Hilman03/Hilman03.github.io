@@ -4,4 +4,4 @@ Personal portfolio of Muhammad Nurhilman bin Mohd Rozalee, an Intelligent System
 
 Live site: https://hilman03.github.io
 
-The whole site is a single `index.html` file. To update it, replace that file and commit.
+The site is one `index.html` file plus the certificate images in `certificates/`. To add a certificate, put its image in that folder and add an entry to the `certs` list in `index.html`.

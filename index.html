@@ -41,12 +41,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
  radial-gradient(36vw 36vw at 18% 82%,rgba(52,199,89,.09),transparent 70%),#f5f5f7}
 h1,h2,h3{font-weight:600;letter-spacing:-.02em}
 .side h1{letter-spacing:-.03em}
-.job,.pc,.feat,.ed > div,.nums > div,.do > div,.sk > div,.ach li,.hello .box{
+.job,.pc,.feat,.ct,.ed > div,.nums > div,.do > div,.sk > div,.ach li,.hello .box{
  background:rgba(255,255,255,.58)!important;
  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
  border:1px solid rgba(255,255,255,.8)!important;
  box-shadow:0 10px 30px rgba(28,32,56,.07),inset 0 1px 0 rgba(255,255,255,.95)}
-.job,.pc,.feat,.sk > div{border-radius:22px!important}
+.job,.pc,.feat,.ct,.sk > div{border-radius:22px!important}
 .soc a,.soc button:not(.p),.filters button:not([aria-pressed=true]),.status{
  background:rgba(255,255,255,.65)!important;-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);
  border:1px solid rgba(255,255,255,.85)!important;box-shadow:0 2px 8px rgba(28,32,56,.05)}
@@ -69,7 +69,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.02em}
 .photo{width:180px!important;height:180px!important;padding:5px!important;background:rgba(255,255,255,.7)!important;border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 10px 30px rgba(28,32,56,.12)}
 main section{border-bottom-color:rgba(0,0,0,.06)!important}
 @media(min-width:981px){.side{padding-top:28px!important;padding-bottom:24px!important}.side h1{margin-top:14px!important}.side .role{margin-top:10px!important}.side .intro{margin-top:6px!important}.status{margin-top:12px!important}.toc{margin-top:14px!important}.toc a{min-height:31px!important}.soc{padding-top:14px!important}.side h1{font-size:44px!important}.side .full{margin-top:4px!important}}
-@media(min-width:981px) and (max-height:820px){.photo{width:160px!important;height:160px!important}.toc a{min-height:28px!important}}
+@media(min-width:981px) and (max-height:820px){.photo{width:150px!important;height:150px!important}.toc a{min-height:26px!important}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -108,7 +108,7 @@ main section{border-bottom-color:rgba(0,0,0,.06)!important}
   <p class="intro">I build AI systems and practical automation that take slow, manual work off people's desks.</p>
   <span class="status"><i></i>Open to graduate roles · Malaysia</span>
   <nav class="toc" id="toc">
-    <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#education">Education</a><a href="#contact">Contact</a>
   </nav>
   <div>
     <div class="soc">
@@ -298,6 +298,30 @@ main h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
 </section>
 
 <style>
+.cts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ct{overflow:hidden;display:flex;flex-direction:column}
+.ct.wide{grid-column:1/-1}
+.ct .shot{display:block;background:#fff;border-bottom:1px solid var(--line)}
+.ct .shot img{display:block;width:100%;height:auto}
+.ct .shot:focus-visible{outline-offset:-4px;border-radius:22px 22px 0 0}
+.ct .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ct .by{font-size:13px;font-weight:600;color:var(--c);margin:0}
+.ct h3{font-size:20px;line-height:1.25}
+.ct.wide h3{font-size:clamp(22px,2.4vw,27px)}
+.ct p.s{margin:0;font-size:15.5px;line-height:1.6}
+.ct .gain{font-size:14px;font-weight:600;margin:2px 0 0}
+.ct .lk{margin-top:auto;padding-top:6px}
+.ct .btn{min-height:40px;font-size:13px;padding:0 14px}
+@media(max-width:700px){.cts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="certificates" class="c-a">
+  <p class="lab">Certificates</p>
+  <h2>Courses I've completed</h2>
+  <p class="sub">What each course covered and the skills I gained. Select a certificate to see it full size.</p>
+  <div class="cts" id="cts"></div>
+</section>
+
+<style>
 .ed{display:grid;gap:12px}
 .ed div{border:1px solid var(--line);border-radius:14px;padding:16px 20px}
 .ed b{display:block;font:500 20px/1.3 var(--serif)}
@@ -316,7 +340,6 @@ main h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
   <div class="ed">
     <div><b>Bachelor of Information Systems (Hons.) Intelligent Systems Engineering</b><span>UiTM · 2024 – 2026 · <em>CGPA 3.73</em></span></div>
     <div><b>Diploma in Computer Science</b><span>UiTM · 2022 – 2024 · <em>CGPA 3.50</em> · MUET Band 4</span></div>
-    <div><b>Oracle Academy: Database Programming with SQL</b><span>Certification · Dec 2024</span></div>
   </div>
   <p class="cw">Coursework: machine learning, artificial intelligence, data mining, data structures, programming for data science, time series and forecasting, probability and statistics.</p>
   <ul class="ach">
@@ -429,6 +452,33 @@ footer{font-size:13px;color:var(--mute);padding:28px 0 40px;display:flex;justify
     ["c-c","Data and BI",["Power BI","DAX","Excel (VBA)","RapidMiner","WEKA","Power Apps","Power Automate"]],
     ["c-d","Development",["FastAPI","Streamlit","HTML/CSS","jQuery","Git","GitHub","Jupyter","VS Code"]]
   ];
+  // To add a certificate: put its image in certificates/ and add an entry here (img and verify are optional)
+  const V = 'https://coursera.org/verify/';
+  const certs = [
+    {cls:"c-a", wide:true, by:"Amazon Web Services · Coursera · Dec 2026", title:"AWS Generative AI and AI Agents with Amazon Bedrock",
+     sum:"Professional Certificate made up of the three AWS courses below, on building generative AI applications, knowledge bases and AI agents.",
+     skills:["Generative AI agents","Retrieval-augmented generation (RAG)","Amazon Bedrock","Prompt engineering","Fine-tuning","Model evaluation","Responsible AI"],
+     img:"aws-generative-ai-agents-bedrock-professional", w:1600, h:1236, verify:V+"professional-cert/5140Y5RAYIY2"},
+    {cls:"c-a", by:"Amazon Web Services · Coursera · Dec 2026", title:"Getting Started with AWS Generative AI for Developers",
+     sum:"Choosing foundation models and using them responsibly on AWS.",
+     skills:["Amazon Bedrock","Foundation model selection","Large language models","Prompt engineering","Responsible AI","APIs"],
+     img:"aws-getting-started-generative-ai", w:1600, h:1236, verify:V+"RR18X4MYAPNS"},
+    {cls:"c-a", by:"Amazon Web Services · Coursera · Dec 2026", title:"Generative AI Applications with Amazon Bedrock",
+     sum:"Building knowledge bases and AI agents that answer from your own data.",
+     skills:["Retrieval-augmented generation (RAG)","AI agents","Knowledge bases","Context management","AI workflows"],
+     img:"aws-generative-ai-applications-bedrock", w:1600, h:1236, verify:V+"E3K438QWGK0X"},
+    {cls:"c-a", by:"Amazon Web Services · Coursera · Dec 2026", title:"Amazon Bedrock Customization, Optimization & Automation",
+     sum:"Adapting models, measuring their quality and improving performance.",
+     skills:["Fine-tuning","Model evaluation","Model optimization","LangChain","Data processing"],
+     img:"aws-bedrock-customization-optimization", w:1600, h:1236, verify:V+"HREHB5BT91FZ"},
+    {cls:"c-b", by:"IBM · Coursera · Dec 2026", title:"Build & Deploy AI Applications with Python & Flask",
+     sum:"Taking an AI application from Python module to a tested, deployed web app.",
+     skills:["Python","Flask","AI integration","Unit testing","APIs","Web deployment","PEP 8"],
+     img:"ibm-ai-applications-python-flask", w:1600, h:1236, verify:V+"N0RUZ7R4TYXX"},
+    {cls:"c-d", wide:true, by:"Oracle Academy · Dec 2024", title:"Database Programming with SQL",
+     sum:"Building physical databases from a design and extracting information with SQL.",
+     skills:["SQL","Writing queries","Creating databases"]}
+  ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const chips = a => `<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
   const link = (u,l,c) => u ? `<a class="btn ${c}" href="${esc(u)}">${esc(l)}</a>` : `<span class="soon">${esc(l)}: soon</span>`;
@@ -470,6 +520,21 @@ footer{font-size:13px;color:var(--mute);padding:28px 0 40px;display:flex;justify
   });
 
   document.getElementById('sk').innerHTML = skills.map(([cl,h,c]) => `<div class="${cl}"><h3>${esc(h)}</h3>${chips(c)}</div>`).join('');
+
+  document.getElementById('cts').innerHTML = certs.map(c => {
+    const src = c.img && `certificates/${esc(c.img)}.webp`;
+    return `
+    <article class="ct ${c.cls}${c.wide?' wide':''}">
+      ${src?`<a class="shot" href="${src}" target="_blank" rel="noopener"><img src="${src}" width="${c.w}" height="${c.h}" loading="lazy" alt="Certificate: ${esc(c.title)}. Opens full size in a new tab."></a>`:''}
+      <div class="body">
+        <p class="by">${esc(c.by)}</p>
+        <h3>${esc(c.title)}</h3>
+        <p class="s">${esc(c.sum)}</p>
+        <p class="gain">Skills gained</p>
+        ${chips(c.skills)}
+        ${c.verify?`<div class="lk"><a class="btn p" href="${esc(c.verify)}" aria-label="Verify on Coursera: ${esc(c.title)}">Verify on Coursera</a></div>`:''}
+      </div>
+    </article>`; }).join('');
 
   const out = document.getElementById('copied');
   document.getElementById('copy').addEventListener('click', async () => {
